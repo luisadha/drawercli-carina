@@ -34,7 +34,7 @@ func runCmd(ctx context.Context, name string, args ...string) (string, error) {
 }
 
 func getPackages(ctx context.Context) ([]string, error) {
-	out, err := runCmd(ctx, "pm", "list", "packages", "--user", "0", "-3")
+	out, err := runCmd(ctx, "pm", "list", "packages", "--user", "0")
 	if err != nil {
 		// continue with whatever returned
 	}
