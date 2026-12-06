@@ -1,5 +1,5 @@
 {
   "name": "drawercli-carina",
-  "type": "installer",
+  "type": "installer/cli-app",
   "version": "1.0.02"
 }
